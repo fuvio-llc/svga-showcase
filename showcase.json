@@ -1,0 +1,142 @@
+[
+ {
+  "slug": "ember-phoenix-regalia-frame-svga",
+  "title": "Ember Phoenix Regalia Frame",
+  "kind": "Avatar frame",
+  "gif": "previews/ember-phoenix-regalia-frame.gif",
+  "size": [
+   260,
+   260
+  ]
+ },
+ {
+  "slug": "amethyst-storm-dragon-frame-svga",
+  "title": "Amethyst Storm Dragon Frame",
+  "kind": "Avatar frame",
+  "gif": "previews/amethyst-storm-dragon-frame.gif",
+  "size": [
+   260,
+   260
+  ]
+ },
+ {
+  "slug": "azure-dragon-exclusive-frame-svga",
+  "title": "Azure Dragon Exclusive Frame",
+  "kind": "Avatar frame",
+  "gif": "previews/azure-dragon-exclusive-frame.gif",
+  "size": [
+   260,
+   260
+  ]
+ },
+ {
+  "slug": "glacier-aurora-crown-frame-svga",
+  "title": "Glacier Aurora Crown Frame",
+  "kind": "Avatar frame",
+  "gif": "previews/glacier-aurora-crown-frame.gif",
+  "size": [
+   260,
+   260
+  ]
+ },
+ {
+  "slug": "emerald-moon-palace-frame-svga",
+  "title": "Emerald Moon Palace Frame",
+  "kind": "Avatar frame",
+  "gif": "previews/emerald-moon-palace-frame.gif",
+  "size": [
+   260,
+   260
+  ]
+ },
+ {
+  "slug": "sealed-with-love-frame-svga",
+  "title": "Sealed With Love Frame",
+  "kind": "Avatar frame",
+  "gif": "previews/sealed-with-love-frame.gif",
+  "size": [
+   260,
+   260
+  ]
+ },
+ {
+  "slug": "svip-7-king-dragon-avatar-frame-svga",
+  "title": "SVIP 7 King Dragon Frame",
+  "kind": "VIP / SVIP",
+  "gif": "previews/svip-7-king-dragon-avatar-frame.gif",
+  "size": [
+   260,
+   260
+  ]
+ },
+ {
+  "slug": "vip-12-dragon-medal-svga",
+  "title": "VIP 12 Dragon Medal",
+  "kind": "VIP / SVIP",
+  "gif": "previews/vip-12-dragon-medal.gif",
+  "size": [
+   260,
+   260
+  ]
+ },
+ {
+  "slug": "imperial-laurel-top-1-frame-svga",
+  "title": "Imperial Laurel Top 1 Frame",
+  "kind": "Ranking frame",
+  "gif": "previews/imperial-laurel-top-1-frame.gif",
+  "size": [
+   260,
+   260
+  ]
+ },
+ {
+  "slug": "top-gamer-1-frame-svga",
+  "title": "Top Gamer 1 Frame",
+  "kind": "Ranking frame",
+  "gif": "previews/top-gamer-1-frame.gif",
+  "size": [
+   260,
+   260
+  ]
+ },
+ {
+  "slug": "pk-battle-top-1-frame-svga",
+  "title": "PK Battle Top 1 Frame",
+  "kind": "Ranking frame",
+  "gif": "previews/pk-battle-top-1-frame.gif",
+  "size": [
+   260,
+   260
+  ]
+ },
+ {
+  "slug": "moonlight-date-kiss-gift-svga",
+  "title": "Moonlight Date Kiss Gift",
+  "kind": "Gift",
+  "gif": "previews/moonlight-date-kiss-gift.gif",
+  "size": [
+   146,
+   260
+  ]
+ },
+ {
+  "slug": "christmas-eve-full-screen-gift-svga",
+  "title": "Christmas Eve Full-Screen Gift",
+  "kind": "Gift",
+  "gif": "previews/christmas-eve-full-screen-gift.gif",
+  "size": [
+   146,
+   260
+  ]
+ },
+ {
+  "slug": "santa-express-train-christmas-ride-svga",
+  "title": "Santa Express Train Ride",
+  "kind": "Ride",
+  "gif": "previews/santa-express-train-christmas-ride.gif",
+  "size": [
+   146,
+   260
+  ]
+ }
+]
